@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { build } from './build.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const current = await build(root);
-const receipt = JSON.parse(await readFile(resolve(root, 'outputs/native-qualification.json')));
+const receipt = JSON.parse(await readFile(resolve(root, 'dist/native-qualification.json')));
 if (
   receipt.status !== 'passed' ||
   receipt.catalogueHash !== current.catalogueHash ||

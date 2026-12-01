@@ -39,7 +39,7 @@ Surfaces. Templates are available to select; projects do not instantiate the who
 Run `npm run format:check`, `npm run lint`, `npm test`, `npm run verify` and `npm run build`.
 These check this repository's index and packaging. Native template semantics are qualified by
 Surface Core using `node scripts/templates/qualify.mjs --catalogue <repo>/dist/catalogue.json
---output <repo>/outputs/native-qualification.json`. Core uses its existing Surface/Space
+--output <repo>/dist/native-qualification.json`. Core uses its existing Surface/Space
 validators and instantiation rules; no copy of the private Core implementation is distributed here.
 
 `npm pack` requires a matching native qualification receipt and a clean committed tree.
