@@ -1,8 +1,11 @@
 # Dagio.ai Surface Templates
 
+Dagio contributions use only `main`, locally and on GitHub. Do not create work, staging or
+backup branches. Source commits do not authorize package publication or deployment.
+
 Optional source checkout for editing the template catalogue. Desktop uses the catalogue
 package pinned by Core; it does not build this repository during startup.
-See the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/development/docs/development.md) for required checkouts and startup commands.
+See the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/main/docs/development.md) for required checkouts and startup commands.
 
 MIT-licensed native templates for Surface, published by **Dagio.ai**. This repository owns
 template content and its catalogue. Surface Core owns validation, rendering, project execution,

@@ -6,7 +6,8 @@ This repository owns MIT template content, listing metadata, collections and cat
 Surface Core owns schemas, renderers, revisions, Graph, permissions, runtime writers and Marketplace.
 Do not implement another template renderer, execution engine, record store or schema validator here.
 
-Work on development and preserve unrelated changes. Keep one native template per directory.
+Work only on main, without additional work or backup branches, and preserve unrelated changes.
+Keep one native template per directory.
 Templates carry independent semantic versions; never modify an already published release in place.
 Do not add user data, tenant identities, credentials, inferred approval, fictional progress or private links.
 Keep Scope, plans and narrative evidence in Surfaces; operational registers use ordinary Data Spaces.
